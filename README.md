@@ -7,12 +7,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Siya210511/LeetCode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Siya210511/LeetCode/tree/master/0217-contains-duplicate) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Siya210511/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Siya210511/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Siya210511/LeetCode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Siya210511/LeetCode/tree/master/0217-contains-duplicate) |
 ## Linked List
 |  |
 | ------- |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Siya210511/LeetCode/tree/master/0217-contains-duplicate) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Siya210511/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## String
 |  |
