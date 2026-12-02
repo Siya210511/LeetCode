@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Siya210511/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Siya210511/LeetCode/tree/master/0217-contains-duplicate) |
+| [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Siya210511/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Siya210511/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Hash Table
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Siya210511/LeetCode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Siya210511/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Siya210511/LeetCode/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Linked List
 |  |
 | ------- |
@@ -37,10 +39,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/Siya210511/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Siya210511/LeetCode/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Siya210511/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 ## String
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/Siya210511/LeetCode/tree/master/0006-zigzag-conversion) |
 | [0242-valid-anagram](https://github.com/Siya210511/LeetCode/tree/master/0242-valid-anagram) |
+| [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
