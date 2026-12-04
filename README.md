@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/Siya210511/LeetCode/tree/master/0006-zigzag-conversion) |
 | [0242-valid-anagram](https://github.com/Siya210511/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Siya210511/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -59,4 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Siya210511/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
