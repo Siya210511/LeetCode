@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Siya210511/LeetCode/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/Siya210511/LeetCode/tree/master/0319-bulb-switcher) |
 ## Recursion
 |  |
 | ------- |
@@ -64,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Siya210511/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Siya210511/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
