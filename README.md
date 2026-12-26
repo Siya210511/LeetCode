@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Siya210511/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Siya210511/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3842-toggle-light-bulbs](https://github.com/Siya210511/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Siya210511/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Siya210511/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [3842-toggle-light-bulbs](https://github.com/Siya210511/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Siya210511/LeetCode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/Siya210511/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Siya210511/LeetCode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3842-toggle-light-bulbs](https://github.com/Siya210511/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -76,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Siya210511/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Siya210511/LeetCode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
